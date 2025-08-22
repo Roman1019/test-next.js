@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import StatusLabel, { Status } from './components/status-label';
+import StatusLabel from './components/status-label';
 import { headers } from 'next/headers';
 import AddCompanyButton from './components/add-company-button';
 import MagicButton from './components/magic-button';
